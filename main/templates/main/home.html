@@ -1,0 +1,72 @@
+{% extends 'main/base.html' %}
+
+{% block title %}Home - Sample Django Project{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="container">
+        <div class="row align-items-center">
+            
+            <!-- Left Text -->
+            <div class="col-lg-6 hero-content">
+                <h1>Created<br><span>Sample Project</span></h1>
+                <p>
+                    A modern and stylish Django sample project with clean design, 
+                    working contact form and database integration.
+                </p>
+                <a href="{% url 'contact' %}" class="btn-yellow">Get in Touch</a>
+            </div>
+
+            <!-- Right Devices (Mockup) -->
+           {% load static %}
+
+<div class="col-lg-6 device-mockup d-none d-lg-block text-center">
+    <!--<img src="{% static 'images/myphoto.jpg' %}" 
+         alt="My Picture"
+         style="max-width: 480px; border-radius: 12px; box-shadow: 0 25px 50px rgba(0,0,0,0.5);">-->
+</div>
+
+</section>
+
+<!-- FEATURES SECTION -->
+<section class="features">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="bi bi-layout-text-window"></i>
+                    </div>
+                    <h5>Fully Responsive</h5>
+                    <p>Looks perfect on desktop, tablet and mobile devices with modern design.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="bi bi-database"></i>
+                    </div>
+                    <h5>Database Ready</h5>
+                    <p>Contact form fully connected to Django model and SQLite database.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="bi bi-lightning-charge"></i>
+                    </div>
+                    <h5>Fast & Clean</h5>
+                    <p>Lightweight code, clean structure and ready for real projects.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

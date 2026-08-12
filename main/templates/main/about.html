@@ -1,0 +1,54 @@
+{% extends 'main/base.html' %}
+
+{% block title %}About Us{% endblock %}
+
+{% block content %}
+
+<!-- Same Hero Style -->
+<section class="hero" style="height: 60vh; min-height: 400px;">
+    <div class="container">
+        <div class="row align-items-center h-100">
+            <div class="col-12 text-center hero-content">
+                <h1>About <span>Us</span></h1>
+                <p class="mx-auto">
+                    Learn more about this modern Django sample project.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Content -->
+<section class="features">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="feature-box text-start">
+                    <h4 class="mb-4">About This Project</h4>
+                    <p>
+                        This is a basic sample Django project created to demonstrate core Django features 
+                        in a clean and practical way.
+                    </p>
+                    <hr>
+                    <h5 class="mt-4">What this project includes:</h5>
+                    <ul>
+                        <li>Home Page with modern design</li>
+                        <li>About Us Page</li>
+                        <li>Contact Us Page with working form + database</li>
+                    </ul>
+
+                    <h5 class="mt-4">How the Contact Form Works</h5>
+                    <ol>
+                        <li>User fills Name, Email, Address and Phone</li>
+                        <li>Form is submitted via POST request</li>
+                        <li>Django validates the data</li>
+                        <li>Data is saved into the database</li>
+                        <li>Success message is shown</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
